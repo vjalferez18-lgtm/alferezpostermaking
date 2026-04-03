@@ -1,0 +1,41 @@
+.heading{
+    color: rgb(18, 143, 192);
+    font-size: 50px;
+    font-family: sans-serif;
+    text-shadow: 0px 3px 3px black;
+}
+
+#quote_container1 {
+    width: 500px;
+    /* The gradient (top layer) comes before the image (bottom layer) */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(1.webp);
+    background-size: cover;
+    background-position: center; /* Recommended to keep the image centered */
+    padding-top: 100px;
+    padding-bottom: 100px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+        box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.5);
+        font-family: sans-serif;
+        text-shadow: 0px 2px 3px black;
+
+}
+body{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     background: linear-gradient(to bottom, #4c97f8b4, #3003f8);
+}
+
+.name{
+
+color: rgb(18, 143, 192);
+    font-size: 20px;
+    font-family: sans-serif;
+    text-shadow: 0px 3px 3px black;
+}
